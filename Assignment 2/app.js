@@ -49,7 +49,7 @@ const displayDrinks = (drinks) => {
 
             <div class ="drink-info">
                 <h5>Name: ${drink.strDrink}</h5>
-                <p>Catagory: ${drink.strCategory || "Not Available"}</p>
+                <p>Category: ${drink.strCategory || "Not Available"}</p>
                 <p>Instructions: ${(drink.strInstructions || "Not Available").slice(0,15)}...</p>
                 <button class ="btn btn-success btn-sm" onclick="addToGroup('${drink.idDrink}')" ${isSelected ? "disabled" : ""}>${isSelected ? "Already Selected" : "Add to Group"}</button>
                 <button class ="btn btn-primary btn-sm" onclick="showDetails('${drink.idDrink}')">Details</button>
