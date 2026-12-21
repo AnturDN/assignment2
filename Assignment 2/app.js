@@ -84,7 +84,7 @@ const searchDrinks = () => {
         }
     })
     .catch(error => {
-        drinkContainer.innerHTML = "<p class='text-danger'>Something went wring!</p>";
+        drinkContainer.innerHTML = "<p class='text-danger'>Something went wrong!</p>";
 
     })
 };
